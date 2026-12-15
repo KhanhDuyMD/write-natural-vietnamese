@@ -1,0 +1,4 @@
+interface:
+  display_name: "Viết tiếng Việt tự nhiên"
+  short_description: "Viết chuẩn học thuật, ưu tiên thuật ngữ y khoa tiếng Việt"
+  default_prompt: "Dùng $write-natural-vietnamese để biên tập bài viết theo văn phong học thuật, ưu tiên thuật ngữ y khoa tiếng Việt và giữ nguyên số liệu, nguồn dẫn."
