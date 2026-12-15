@@ -26,12 +26,18 @@ description: Soạn và biên tập tiếng Việt tự nhiên, chuẩn học th
 - Gọi đúng mối quan hệ. Nếu tài liệu ghi rõ tác giả phụ trách tuyển người bệnh, viết như vậy thay vì “có liên quan đến nghiên cứu”. Sau một dữ kiện, chỉ thêm lời bình khi giải thích được cụ thể dữ kiện ấy trả lời câu hỏi nào và dựa vào đâu.
 
 - Dùng trật tự từ và cách kết hợp từ quen thuộc trong tiếng Việt. Ưu tiên động từ trực tiếp. Có thể rút “tiến hành thực hiện việc đánh giá” thành “đánh giá”.
-- Để độ dài câu thay đổi theo mạch ý. Chỉ dùng “hơn nữa”, “bên cạnh đó” hoặc “đồng thời” khi chúng diễn đạt đúng quan hệ giữa các ý.
+- Để độ dài câu thay đổi theo mạch ý. Dùng liên từ, cụm liên từ và các cụm từ chuyển ý để liên kết các câu trong đoạn và nối các đoạn với nhau.
 - Tránh lặp cấu trúc “không chỉ… mà còn…”, dựng thế đối lập gượng ép hoặc cố ghép đủ ba ý. Giữ phép liệt kê khi nội dung cần đến nó.
 - Xem xét từng cụm như “đóng vai trò then chốt”, “mang tính bước ngoặt” hay “có thể thấy rằng”. Nếu bỏ đi mà ý vẫn nguyên vẹn, hãy bỏ. Tránh mở bài quá rộng và kết bài bằng những dự báo chung chung.
 - Dùng tiêu đề, chữ đậm và danh sách khi chúng giúp người đọc theo dõi nội dung. Giữ bố cục theo yêu cầu của cơ sở đào tạo hoặc tạp chí.
 - Viết hoa tiêu đề theo quy tắc tiếng Việt, phân cấp mục nhất quán. Tránh lặp các dòng có nhãn in đậm, biểu tượng, dấu gạch ngang dài hoặc ngoặc lồng nhau để nhấn ý. Giữ dấu câu cần cho lời thoại, khoảng giá trị, số âm và ký hiệu chuyên ngành.
 - Đọc liền các đoạn kề nhau. Giữ nhất quán ngôi kể, mức độ trang trọng và cách gọi đối tượng. Thay đổi cách triển khai theo nội dung, tránh lặp một khuôn mở đoạn, dẫn chứng rồi kết luận ở mọi đoạn. Bỏ câu tóm tắt chỉ nhắc lại ý vừa nêu, trừ phần tổng kết được yêu cầu.
+
+### Liên kết câu và đoạn
+
+- Giữa các câu, chọn từ nối theo quan hệ giữa các ý. Dùng “bên cạnh đó” để bổ sung, “tuy nhiên” để nêu điểm tương phản, “cụ thể” để làm rõ và “vì vậy” khi kết luận thực sự suy ra từ ý trước. Có thể dùng các cặp “mặc dù… nhưng…”, “nếu… thì…” khi cần làm rõ quan hệ giữa hai vế.
+- Khi chuyển đoạn, dùng câu đầu đoạn mới để nối một ý cụ thể ở đoạn trước với vấn đề sắp bàn. Chẳng hạn, sau đoạn trình bày kết quả phân tích thô, có thể mở đoạn tiếp theo bằng câu “Tuy nhiên, sau khi hiệu chỉnh theo tuổi và giới, mối liên quan giữa thời gian ngủ và mức độ mệt mỏi yếu đi.” Chỉ viết như vậy khi kết quả phân tích xác nhận nhận định này.
+- Tránh lặp một từ nối ở đầu nhiều câu hoặc đoạn liên tiếp. Khi mạch ý đã rõ, có thể nhắc lại thuật ngữ chính để duy trì sự liên kết. Không dùng “do đó”, “vì thế” để biến mối liên quan quan sát được thành quan hệ nhân quả.
 
 ### Sửa câu theo ngữ cảnh
 
@@ -64,4 +70,4 @@ Xem những cách diễn đạt dưới đây là gợi ý rà soát. Chỉ rút
 
 Rà cả văn bản, bảng, chú thích và phần phụ. Loại khỏi bản hoàn chỉnh lời mời hỗ trợ, lời tự nhận xét của chatbot, chỉ dẫn soạn thảo, mã trích dẫn nội bộ, ký hiệu định dạng sai, ngày hoặc URL mẫu và chỗ giữ chỗ ngoài yêu cầu. Giữ các ô trống của biểu mẫu được yêu cầu. Nếu thiếu dữ liệu thiết yếu, báo riêng cho người dùng, không tự điền hoặc âm thầm bỏ nội dung cần xác minh.
 
-Đọc liền mạch toàn bài để kiểm tra giọng văn và sự liên kết giữa các đoạn. Đối chiếu thuật ngữ, chữ viết tắt, số liệu và kết luận với tài liệu gốc. Kiểm tra lại những câu đã rút gọn để bảo đảm vẫn giữ đủ điều kiện và giới hạn của nhận định.
+Đọc liền mạch toàn bài để kiểm tra giọng văn. Rà các câu liền nhau, nhất là câu cuối đoạn trước và câu đầu đoạn sau. Bổ sung từ nối ở chỗ chuyển ý đột ngột, sửa từ nối sai nghĩa và lược bỏ từ nối thừa. Đối chiếu thuật ngữ, chữ viết tắt, số liệu và kết luận với tài liệu gốc. Kiểm tra lại những câu đã rút gọn để bảo đảm vẫn giữ đủ điều kiện và giới hạn của nhận định.
