@@ -1,6 +1,6 @@
 # Viết tiếng Việt tự nhiên
 
-`write-natural-vietnamese` là skill dành cho Codex để soạn, dịch và biên tập văn bản tiếng Việt, đặc biệt là đề cương, luận văn và bài báo y khoa. Skill hướng dẫn Codex ưu tiên thuật ngữ tiếng Việt đã được chuyên ngành sử dụng, giữ nguyên số liệu và diễn đạt kết luận đúng với bằng chứng.
+`write-natural-vietnamese` là skill dành cho Claude và Codex để soạn, dịch và biên tập văn bản tiếng Việt, đặc biệt là đề cương, luận văn và bài báo y khoa. Skill hướng dẫn trợ lý ưu tiên thuật ngữ tiếng Việt đã được chuyên ngành sử dụng, giữ nguyên số liệu và diễn đạt kết luận đúng với bằng chứng.
 
 ## Ví dụ biên tập
 
@@ -18,33 +18,65 @@ Câu sửa nêu rõ tiêu chí khảo sát và mức chênh lệch giữa hai nh
 
 ## Cài đặt
 
-Nếu đã có Git, chạy lệnh sau trong PowerShell để cài skill cho tài khoản Windows hiện tại.
+Claude và Codex dùng chung tệp `SKILL.md`. Chọn cách cài theo công cụ bạn dùng. Các lệnh dưới đây chạy trong PowerShell và cần có Git.
+
+### Claude Code
+
+```powershell
+git clone https://github.com/KhanhDuyMD/write-natural-vietnamese.git "$env:USERPROFILE\.claude\skills\write-natural-vietnamese"
+```
+
+### Codex
 
 ```powershell
 git clone https://github.com/KhanhDuyMD/write-natural-vietnamese.git "$env:USERPROFILE\.agents\skills\write-natural-vietnamese"
 ```
 
-Nếu đã cài bằng lệnh trên, cập nhật bản hiện có bằng lệnh sau.
+### Dùng cả hai với một bản cài
+
+Cài theo lệnh của Codex, rồi tạo liên kết để Claude Code đọc cùng thư mục đó.
 
 ```powershell
-git -C "$env:USERPROFILE\.agents\skills\write-natural-vietnamese" pull --ff-only
+New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude\skills"
 ```
 
-## Cách dùng trong Codex
+```powershell
+New-Item -ItemType Junction -Path "$env:USERPROFILE\.claude\skills\write-natural-vietnamese" -Target "$env:USERPROFILE\.agents\skills\write-natural-vietnamese"
+```
 
-Gọi `$write-natural-vietnamese` trong yêu cầu và gửi kèm đoạn văn hoặc tài liệu cần xử lý. Nếu cơ sở đào tạo hay tạp chí có quy định riêng, hãy gửi kèm hướng dẫn đó.
+### Claude trên web và ứng dụng
+
+Trong thư mục kho đã clone, tạo tệp ZIP rồi tải lên ở mục quản lý Skills của Claude.
+
+```powershell
+git archive --format=zip --prefix=write-natural-vietnamese/ -o write-natural-vietnamese.zip HEAD
+```
+
+### Cập nhật
+
+Chạy lệnh sau trong thư mục đã cài. Với bản tải lên Claude trên web, hãy tạo lại tệp ZIP và tải lên lần nữa.
+
+```powershell
+git pull --ff-only
+```
+
+## Cách dùng
+
+Trong Claude Code, gọi `/write-natural-vietnamese`. Trong Codex, gọi `$write-natural-vietnamese`. Trên Claude web và ứng dụng, nhắc tên skill trong yêu cầu. Gửi kèm đoạn văn hoặc tài liệu cần xử lý, cùng quy định riêng của cơ sở đào tạo hay tạp chí nếu có.
+
+Các ví dụ dưới đây dùng cú pháp của Claude Code. Với Codex, thay `/` bằng `$`.
 
 ### Biên tập luận văn
 
-> $write-natural-vietnamese Chỉnh phần Đặt vấn đề dưới đây. Nêu rõ khoảng trống nghiên cứu, giữ nguyên mục tiêu đã duyệt và số thứ tự trích dẫn. Chỉ trả lại bản đã chỉnh.
+> /write-natural-vietnamese Chỉnh phần Đặt vấn đề dưới đây. Nêu rõ khoảng trống nghiên cứu, giữ nguyên mục tiêu đã duyệt và số thứ tự trích dẫn. Chỉ trả lại bản đã chỉnh.
 
 ### Viết phần kết quả từ bảng số liệu
 
-> $write-natural-vietnamese Viết phần Kết quả theo từng mục tiêu từ các bảng đính kèm. Phân biệt ước lượng thô và ước lượng hiệu chỉnh. Nếu số liệu giữa các bảng mâu thuẫn, báo riêng để tôi kiểm tra.
+> /write-natural-vietnamese Viết phần Kết quả theo từng mục tiêu từ các bảng đính kèm. Phân biệt ước lượng thô và ước lượng hiệu chỉnh. Nếu số liệu giữa các bảng mâu thuẫn, báo riêng để tôi kiểm tra.
 
 ### Dịch tài liệu y khoa
 
-> $write-natural-vietnamese Dịch đoạn sau cho bác sĩ nội trú. Ưu tiên thuật ngữ tiếng Việt. Khi chưa có cách dịch đáng tin cậy, giữ thuật ngữ gốc và giải thích ngắn ở lần xuất hiện đầu tiên.
+> /write-natural-vietnamese Dịch đoạn sau cho bác sĩ nội trú. Ưu tiên thuật ngữ tiếng Việt. Khi chưa có cách dịch đáng tin cậy, giữ thuật ngữ gốc và giải thích ngắn ở lần xuất hiện đầu tiên.
 
 ## Phạm vi rà soát
 
